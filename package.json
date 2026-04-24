@@ -1,0 +1,30 @@
+{
+  "name": "locadoura_filmesmvc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon ./src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VKMaskara/Locadoura_FilmesMVC.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/VKMaskara/Locadoura_FilmesMVC/issues"
+  },
+  "homepage": "https://github.com/VKMaskara/Locadoura_FilmesMVC#readme",
+  "dependencies": {
+    "express": "5.2.1",
+    "knex": "3.2.9",
+    "sqlite3": "6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.14"
+  }
+}
