@@ -3,7 +3,7 @@ const app = express()
 app.use(express.json())
 
 app.get("/", (req, res) => {
-    res.send("Só pra ver seaprendi a o MVC")
+   return res.send("Locadora do Kauê")
 })
 
 module.exports = app

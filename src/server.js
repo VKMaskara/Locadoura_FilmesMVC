@@ -1,5 +1,7 @@
 const app = require("./app")
 
-app.listen(3000, () => {
-    console.log("A locadora está => http://localhost:3000")
+const SERVER_PORT = 3000
+
+app.listen(SERVER_PORT, () => {
+    console.log(`A locadora está => http://localhost:${SERVER_PORT}`)
 })
