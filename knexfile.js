@@ -8,7 +8,7 @@ module.exports = {
   development: {
     client: 'sqlite3',
     connection: {
-      filename: './scr/database/database.sqlite'
+      filename: './src/database/database.sqlite'
     },
     useNullAsDefault: true
   },
