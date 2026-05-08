@@ -9,8 +9,14 @@ module.exports = {
     client: 'sqlite3',
     connection: {
       filename: './src/database/database.sqlite'
+
     },
-    useNullAsDefault: true
+    useNullAsDefault : true,
+    migrations: {
+       
+      directory: './src/database/migrations'
+
+    }
   },
 
   staging: {
@@ -46,3 +52,4 @@ module.exports = {
   }
 
 };
+

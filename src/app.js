@@ -1,15 +1,18 @@
 const express = require("express")
 
-const testeRoutes = require("./routes/testeRoutes")
+
+const testRoutes = require ("./routes/testRoutes")
 
 const app = express()
 
 app.use(express.json())
 
-app.get("/", (req, res) => {
-   return res.send("Locadora do Kauê")
-})
+app.get("/", (req, res ) => {
 
-app.use("/test", testeRoutes)
+ return res.send(" API DA LOCADORA ESTÁ PEGANDO COM SUCESSO ")
+
+} )
+
+app.use("/test", testRoutes)
 
 module.exports = app
