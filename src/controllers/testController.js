@@ -4,10 +4,10 @@ const testConnection = async (req, res) => {
     try {
         await connection.raw("SELECT 1+1 as result")
 
-        return res.json({ mensagem: "O banco de dados esta conectato ;)" })
+        return res.json({ message: "Banco conectado com sucesso :)" })
     } catch (error) {
         return res.status(500).json({
-            mensagem: "Erro ao conectar o banco :/",
+            message: "Erro ao conectar ao banco :(",
             error: error
         })
     }
@@ -15,10 +15,11 @@ const testConnection = async (req, res) => {
 
 const listTables = async (req, res) => {
     try {
-        const table = await connection.raw(
-            "SELECT name FROM sqlite_master WHERE type ='table'"
+        const tables = await connection.raw(
+            "SELECT name FROM sqlite_master WHERE type = 'table'"
         )
-        return res.json(table)
+
+        return res.json(tables)
     } catch (error) {
         return res.status(500).json(error)
     }
